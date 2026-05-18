@@ -1,0 +1,35 @@
+body{
+    background: rgb(100, 100, 236);
+    font: nomal 15pt Arial;
+
+}
+header{
+   color: aliceblue; 
+   text-align: center;
+}
+section{
+    background-color: #f5f3f0;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.631);
+    text-align: center;
+}
+footer{
+    color: aliceblue;
+    text-align: center;
+    font-style: italic;
+}
+#foto img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto; /* Centraliza a foto dentro da section */
+}
+div {
+    padding: 15px;
+}
+
